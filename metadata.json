@@ -1,0 +1,6 @@
+{
+  "name": "SOLOMAJESTY.COM",
+  "description": "Ultra-luxury men's fashion and premier heritage brands online. Curated Italian tailoring, vicuna and cashmere outerwear, Goodyear-welted footwear, and Swiss haute horlogerie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
